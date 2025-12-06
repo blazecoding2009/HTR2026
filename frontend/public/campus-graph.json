@@ -1,0 +1,4362 @@
+{
+  "nodes": {
+    "105": {
+      "id": "105",
+      "type": "room",
+      "floor": 1,
+      "x": 902,
+      "y": 647.1999969482422,
+      "neighbors": [
+        "portal_105"
+      ],
+      "roomNumber": "105"
+    },
+    "107": {
+      "id": "107",
+      "type": "room",
+      "floor": 1,
+      "x": 971,
+      "y": 645.1999969482422,
+      "neighbors": [
+        "portal_107"
+      ],
+      "roomNumber": "107"
+    },
+    "110": {
+      "id": "110",
+      "type": "room",
+      "floor": 1,
+      "x": 771,
+      "y": 731.1999969482422,
+      "neighbors": [
+        "portal_110"
+      ],
+      "roomNumber": "110"
+    },
+    "111": {
+      "id": "111",
+      "type": "room",
+      "floor": 1,
+      "x": 752,
+      "y": 730.1999969482422,
+      "neighbors": [
+        "portal_111"
+      ],
+      "roomNumber": "111"
+    },
+    "112": {
+      "id": "112",
+      "type": "room",
+      "floor": 1,
+      "x": 853,
+      "y": 730.1999969482422,
+      "neighbors": [
+        "portal_112"
+      ],
+      "roomNumber": "112"
+    },
+    "113": {
+      "id": "113",
+      "type": "room",
+      "floor": 1,
+      "x": 866,
+      "y": 730.1999969482422,
+      "neighbors": [
+        "portal_113"
+      ],
+      "roomNumber": "113"
+    },
+    "115": {
+      "id": "115",
+      "type": "room",
+      "floor": 1,
+      "x": 979,
+      "y": 731.1999969482422,
+      "neighbors": [
+        "portal_115"
+      ],
+      "roomNumber": "115"
+    },
+    "119": {
+      "id": "119",
+      "type": "room",
+      "floor": 1,
+      "x": 1012,
+      "y": 663.1999969482422,
+      "neighbors": [
+        "portal_119"
+      ],
+      "roomNumber": "119"
+    },
+    "121": {
+      "id": "121",
+      "type": "room",
+      "floor": 1,
+      "x": 1007,
+      "y": 550,
+      "neighbors": [
+        "portal_121"
+      ],
+      "roomNumber": "121"
+    },
+    "123": {
+      "id": "123",
+      "type": "room",
+      "floor": 1,
+      "x": 1007,
+      "y": 531,
+      "neighbors": [
+        "portal_123"
+      ],
+      "roomNumber": "123"
+    },
+    "133": {
+      "id": "133",
+      "type": "room",
+      "floor": 1,
+      "x": 688,
+      "y": 320,
+      "neighbors": [
+        "portal_133"
+      ],
+      "roomNumber": "133"
+    },
+    "202": {
+      "id": "202",
+      "type": "room",
+      "floor": 2,
+      "x": 750,
+      "y": 400,
+      "neighbors": [
+        "portal_202"
+      ],
+      "roomNumber": "202"
+    },
+    "210": {
+      "id": "210",
+      "type": "room",
+      "floor": 2,
+      "x": 750,
+      "y": 200,
+      "neighbors": [
+        "portal_210"
+      ],
+      "roomNumber": "210"
+    },
+    "stair_2_1": {
+      "id": "stair_2_1",
+      "type": "stairs",
+      "floor": 2,
+      "x": 450,
+      "y": 300,
+      "neighbors": [
+        "junction_B2"
+      ]
+    },
+    "junction_B2": {
+      "id": "junction_B2",
+      "type": "junction",
+      "floor": 2,
+      "x": 600,
+      "y": 300,
+      "neighbors": [
+        "stair_2_1",
+        "portal_210",
+        "portal_202",
+        "elev_2"
+      ]
+    },
+    "elev_2": {
+      "id": "elev_2",
+      "type": "elevator",
+      "floor": 2,
+      "x": 300,
+      "y": 500,
+      "neighbors": [
+        "junction_B2"
+      ]
+    },
+    "139_music": {
+      "id": "139_music",
+      "type": "room",
+      "floor": 1,
+      "x": 441,
+      "y": 325,
+      "neighbors": [
+        "portal_139_music"
+      ],
+      "roomNumber": "139"
+    },
+    "137_vocal": {
+      "id": "137_vocal",
+      "type": "room",
+      "floor": 1,
+      "x": 506,
+      "y": 325,
+      "neighbors": [
+        "portal_137_vocal"
+      ],
+      "roomNumber": "137"
+    },
+    "135_commtech": {
+      "id": "135_commtech",
+      "type": "room",
+      "floor": 1,
+      "x": 636,
+      "y": 322,
+      "neighbors": [
+        "portal_135_commtech"
+      ],
+      "roomNumber": "135"
+    },
+    "131_woodshop": {
+      "id": "131_woodshop",
+      "type": "room",
+      "floor": 1,
+      "x": 804,
+      "y": 324,
+      "neighbors": [
+        "portal_131_woodshop"
+      ],
+      "roomNumber": "131"
+    },
+    "theatre": {
+      "id": "theatre",
+      "type": "room",
+      "floor": 1,
+      "x": 502,
+      "y": 327,
+      "neighbors": [],
+      "roomNumber": "theatre"
+    },
+    "gym2_big": {
+      "id": "gym2_big",
+      "type": "room",
+      "floor": 1,
+      "x": 722,
+      "y": 342,
+      "neighbors": [
+        "portal_gym2_big"
+      ],
+      "roomNumber": "big gym"
+    },
+    "gym1_small": {
+      "id": "gym1_small",
+      "type": "room",
+      "floor": 1,
+      "x": 647,
+      "y": 338,
+      "neighbors": [
+        "portal_gym1_small"
+      ],
+      "roomNumber": "small gym"
+    },
+    "gym3_big": {
+      "id": "gym3_big",
+      "type": "room",
+      "floor": 1,
+      "x": 847,
+      "y": 340,
+      "neighbors": [
+        "portal_gym3_big"
+      ],
+      "roomNumber": "big gym"
+    },
+    "fitness_centre": {
+      "id": "fitness_centre",
+      "type": "room",
+      "floor": 1,
+      "x": 931,
+      "y": 312,
+      "neighbors": [
+        "portal_fitness_centre"
+      ],
+      "roomNumber": "fitness"
+    },
+    "washroom_f1": {
+      "id": "washroom_f1",
+      "type": "room",
+      "floor": 1,
+      "x": 971,
+      "y": 325,
+      "neighbors": [
+        "portal_washroom_f1"
+      ],
+      "roomNumber": "female washroom"
+    },
+    "changeroom_f": {
+      "id": "changeroom_f",
+      "type": "room",
+      "floor": 1,
+      "x": 1062,
+      "y": 325,
+      "neighbors": [
+        "portal_changeroom_f"
+      ],
+      "roomNumber": "female change room"
+    },
+    "washroom_m1": {
+      "id": "washroom_m1",
+      "type": "room",
+      "floor": 1,
+      "x": 1009,
+      "y": 348,
+      "neighbors": [
+        "portal_washroom_m1"
+      ],
+      "roomNumber": "male washroom"
+    },
+    "changeroom_m": {
+      "id": "changeroom_m",
+      "type": "room",
+      "floor": 1,
+      "x": 1008,
+      "y": 402,
+      "neighbors": [
+        "portal_changeroom_m"
+      ],
+      "roomNumber": "male changeroom"
+    },
+    "125_coop": {
+      "id": "125_coop",
+      "type": "room",
+      "floor": 1,
+      "x": 1009,
+      "y": 487,
+      "neighbors": [
+        "portal_125_coop"
+      ],
+      "roomNumber": "125"
+    },
+    "gym4_big": {
+      "id": "gym4_big",
+      "type": "room",
+      "floor": 1,
+      "x": 946,
+      "y": 543,
+      "neighbors": [
+        "portal_gym4_big"
+      ],
+      "roomNumber": "big gym"
+    },
+    "gym5_big": {
+      "id": "gym5_big",
+      "type": "room",
+      "floor": 1,
+      "x": 726,
+      "y": 544,
+      "neighbors": [
+        "portal_gym5_big"
+      ],
+      "roomNumber": "big gym"
+    },
+    "gym6_small": {
+      "id": "gym6_small",
+      "type": "room",
+      "floor": 1,
+      "x": 646,
+      "y": 545,
+      "neighbors": [
+        "portal_gym6_small"
+      ],
+      "roomNumber": "small gym"
+    },
+    "wolf_den": {
+      "id": "wolf_den",
+      "type": "room",
+      "floor": 1,
+      "x": 927,
+      "y": 617,
+      "neighbors": [
+        "portal_wolf_den"
+      ],
+      "roomNumber": "wolf den"
+    },
+    "103_studco": {
+      "id": "103_studco",
+      "type": "room",
+      "floor": 1,
+      "x": 842,
+      "y": 647.1999969482422,
+      "neighbors": [
+        "portal_103_studco"
+      ],
+      "roomNumber": "103"
+    },
+    "101_business": {
+      "id": "101_business",
+      "type": "room",
+      "floor": 1,
+      "x": 768,
+      "y": 647.1999969482422,
+      "neighbors": [
+        "portal_101_business"
+      ],
+      "roomNumber": "101"
+    },
+    "117_techdesign": {
+      "id": "117_techdesign",
+      "type": "room",
+      "floor": 1,
+      "x": 1013,
+      "y": 731.1999969482422,
+      "neighbors": [
+        "portal_117_techdesign"
+      ],
+      "roomNumber": "117"
+    },
+    "109_foods": {
+      "id": "109_foods",
+      "type": "room",
+      "floor": 1,
+      "x": 642,
+      "y": 732.1999969482422,
+      "neighbors": [
+        "portal_109_foods"
+      ],
+      "roomNumber": "109"
+    },
+    "washroom_m2": {
+      "id": "washroom_m2",
+      "type": "room",
+      "floor": 1,
+      "x": 649,
+      "y": 663.1999969482422,
+      "neighbors": [
+        "portal_washroom_m2"
+      ],
+      "roomNumber": "male washroom"
+    },
+    "washroom_f2": {
+      "id": "washroom_f2",
+      "type": "room",
+      "floor": 1,
+      "x": 615,
+      "y": 660.1999969482422,
+      "neighbors": [
+        "portal_washroom_f2"
+      ],
+      "roomNumber": "female washroom"
+    },
+    "mail_room": {
+      "id": "mail_room",
+      "type": "room",
+      "floor": 1,
+      "x": 524,
+      "y": 647.1999969482422,
+      "neighbors": [
+        "portal_mail_room"
+      ],
+      "roomNumber": "mail room"
+    },
+    "main_office": {
+      "id": "main_office",
+      "type": "room",
+      "floor": 1,
+      "x": 444,
+      "y": 664.1999969482422,
+      "neighbors": [
+        "portal_main_office"
+      ],
+      "roomNumber": "office"
+    },
+    "guidance_office": {
+      "id": "guidance_office",
+      "type": "room",
+      "floor": 1,
+      "x": 343,
+      "y": 666.1999969482422,
+      "neighbors": [
+        "portal_guidance_office"
+      ],
+      "roomNumber": "guidance"
+    },
+    "staff_room": {
+      "id": "staff_room",
+      "type": "room",
+      "floor": 1,
+      "x": 337,
+      "y": 595.1999969482422,
+      "neighbors": [
+        "portal_staff_room"
+      ],
+      "roomNumber": "staff room"
+    },
+    "staff_washroom_f": {
+      "id": "staff_washroom_f",
+      "type": "room",
+      "floor": 1,
+      "x": 334,
+      "y": 570.1999969482422,
+      "neighbors": [
+        "portal_staff_washroom_f"
+      ],
+      "roomNumber": "female staff washroom"
+    },
+    "servery": {
+      "id": "servery",
+      "type": "room",
+      "floor": 1,
+      "x": 334,
+      "y": 349.2000045776367,
+      "neighbors": [
+        "portal_servery"
+      ],
+      "roomNumber": "servery"
+    },
+    "custodian": {
+      "id": "custodian",
+      "type": "room",
+      "floor": 1,
+      "x": 332,
+      "y": 297.2000045776367,
+      "neighbors": [
+        "portal_custodian"
+      ],
+      "roomNumber": "custodian"
+    },
+    "142_art": {
+      "id": "142_art",
+      "type": "room",
+      "floor": 1,
+      "x": 397,
+      "y": 227.20000076293945,
+      "neighbors": [
+        "portal_142_art"
+      ],
+      "roomNumber": "142"
+    },
+    "144_art": {
+      "id": "144_art",
+      "type": "room",
+      "floor": 1,
+      "x": 562,
+      "y": 227.20000076293945,
+      "neighbors": [
+        "portal_144_art"
+      ],
+      "roomNumber": "144"
+    },
+    "stair_back1": {
+      "id": "stair_back1",
+      "type": "stairs",
+      "floor": 1,
+      "x": 1048,
+      "y": 650,
+      "neighbors": [
+        "junction6"
+      ],
+      "roomNumber": "stairs"
+    },
+    "stair_back2": {
+      "id": "stair_back2",
+      "type": "stairs",
+      "floor": 1,
+      "x": 1046,
+      "y": 613,
+      "neighbors": [
+        "junction6"
+      ],
+      "roomNumber": "stairs"
+    },
+    "theatre_2": {
+      "id": "theatre_2",
+      "type": "room",
+      "floor": 1,
+      "x": 418,
+      "y": 542,
+      "neighbors": [
+        "portal_theatre_2"
+      ],
+      "roomNumber": "theatre"
+    },
+    "cafetorium": {
+      "id": "cafetorium",
+      "type": "room",
+      "floor": 1,
+      "x": 306,
+      "y": 431,
+      "neighbors": [
+        "portal_cafetorium"
+      ],
+      "roomNumber": "cafetorium"
+    },
+    "stair_front1": {
+      "id": "stair_front1",
+      "type": "stairs",
+      "floor": 1,
+      "x": 308,
+      "y": 617,
+      "neighbors": [
+        "junction13"
+      ],
+      "roomNumber": "stairs"
+    },
+    "stair_front2": {
+      "id": "stair_front2",
+      "type": "stairs",
+      "floor": 1,
+      "x": 308,
+      "y": 649,
+      "neighbors": [
+        "junction13"
+      ]
+    },
+    "elevator": {
+      "id": "elevator",
+      "type": "elevator",
+      "floor": 1,
+      "x": 408,
+      "y": 664,
+      "neighbors": [
+        "junction14"
+      ],
+      "roomNumber": "elevator"
+    },
+    "stairs_left_1": {
+      "id": "stairs_left_1",
+      "type": "elevator",
+      "floor": 1,
+      "x": 642,
+      "y": 607.1999969482422,
+      "neighbors": [
+        "junction16",
+        "junction17",
+        "junction9"
+      ],
+      "roomNumber": "stairs"
+    },
+    "stairs_right_1": {
+      "id": "stairs_right_1",
+      "type": "elevator",
+      "floor": 1,
+      "x": 624,
+      "y": 711.1999969482422,
+      "neighbors": [
+        "junction8"
+      ],
+      "roomNumber": "stairs"
+    },
+    "p8": {
+      "id": "p8",
+      "type": "room",
+      "floor": 1,
+      "x": 269,
+      "y": 144,
+      "neighbors": [
+        "portal_p8"
+      ],
+      "roomNumber": "portable 8"
+    },
+    "p7": {
+      "id": "p7",
+      "type": "room",
+      "floor": 1,
+      "x": 376,
+      "y": 119,
+      "neighbors": [
+        "portal_p7"
+      ],
+      "roomNumber": "portable 7"
+    },
+    "p5": {
+      "id": "p5",
+      "type": "room",
+      "floor": 1,
+      "x": 772,
+      "y": 121,
+      "neighbors": [
+        "portal_p5"
+      ],
+      "roomNumber": "portable 5"
+    },
+    "p4": {
+      "id": "p4",
+      "type": "room",
+      "floor": 1,
+      "x": 883,
+      "y": 119,
+      "neighbors": [
+        "portal_p4"
+      ],
+      "roomNumber": "portable 4"
+    },
+    "p1": {
+      "id": "p1",
+      "type": "room",
+      "floor": 1,
+      "x": 995,
+      "y": 118,
+      "neighbors": [
+        "portal_p1"
+      ],
+      "roomNumber": "portable 1"
+    },
+    "p6": {
+      "id": "p6",
+      "type": "room",
+      "floor": 1,
+      "x": 851,
+      "y": 0,
+      "neighbors": [
+        "portal_p6"
+      ],
+      "roomNumber": "portable 6"
+    },
+    "p3": {
+      "id": "p3",
+      "type": "room",
+      "floor": 1,
+      "x": 962,
+      "y": 0,
+      "neighbors": [
+        "portal_p3"
+      ],
+      "roomNumber": "portable 3"
+    },
+    "p2": {
+      "id": "p2",
+      "type": "room",
+      "floor": 1,
+      "x": 1076,
+      "y": 1,
+      "neighbors": [
+        "portal_p2"
+      ],
+      "roomNumber": "portable 2"
+    },
+    "pit_1": {
+      "id": "pit_1",
+      "type": "room",
+      "floor": 1,
+      "x": 395,
+      "y": 585.8000030517578,
+      "neighbors": [
+        "portal_pit_1"
+      ],
+      "roomNumber": "pit"
+    },
+    "junction4": {
+      "id": "junction4",
+      "type": "junction",
+      "floor": 1,
+      "x": 1008,
+      "y": 328,
+      "neighbors": [
+        "portal_washroom_m1",
+        "portal_changeroom_f",
+        "portal_washroom_f1"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction5": {
+      "id": "junction5",
+      "type": "junction",
+      "floor": 1,
+      "x": 1008,
+      "y": 544,
+      "neighbors": [],
+      "roomNumber": "junction"
+    },
+    "junction6": {
+      "id": "junction6",
+      "type": "junction",
+      "floor": 1,
+      "x": 1006,
+      "y": 628,
+      "neighbors": [
+        "portal_119",
+        "portal_107",
+        "portal_121",
+        "stair_back2",
+        "stair_back1",
+        "street2"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction7": {
+      "id": "junction7",
+      "type": "junction",
+      "floor": 1,
+      "x": 1011,
+      "y": 728,
+      "neighbors": [],
+      "roomNumber": "junction"
+    },
+    "junction8": {
+      "id": "junction8",
+      "type": "junction",
+      "floor": 1,
+      "x": 639,
+      "y": 718,
+      "neighbors": [
+        "stairs_right_1",
+        "portal_109_foods"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction9": {
+      "id": "junction9",
+      "type": "junction",
+      "floor": 1,
+      "x": 637,
+      "y": 631,
+      "neighbors": [
+        "stairs_left_1",
+        "portal_washroom_f2",
+        "portal_washroom_m2",
+        "portal_101_business",
+        "street1s"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction10": {
+      "id": "junction10",
+      "type": "junction",
+      "floor": 1,
+      "x": 665,
+      "y": 544,
+      "neighbors": [
+        "portal_gym6_small",
+        "portal_gym5_big",
+        "junction16"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction11": {
+      "id": "junction11",
+      "type": "junction",
+      "floor": 1,
+      "x": 616,
+      "y": 544,
+      "neighbors": [
+        "portal_theatre_2",
+        "portal_gym6_small",
+        "junction17"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction13": {
+      "id": "junction13",
+      "type": "junction",
+      "floor": 1,
+      "x": 338,
+      "y": 646,
+      "neighbors": [
+        "portal_staff_room",
+        "stair_front2",
+        "stair_front1",
+        "portal_guidance_office",
+        "junction14"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction1": {
+      "id": "junction1",
+      "type": "junction",
+      "floor": 1,
+      "x": 355,
+      "y": 232,
+      "neighbors": [
+        "portal_custodian",
+        "portal_142_art",
+        "portal_p8"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction2": {
+      "id": "junction2",
+      "type": "junction",
+      "floor": 1,
+      "x": 345,
+      "y": 324,
+      "neighbors": [
+        "portal_custodian",
+        "portal_servery",
+        "portal_139_music"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction3": {
+      "id": "junction3",
+      "type": "junction",
+      "floor": 1,
+      "x": 340,
+      "y": 536,
+      "neighbors": [
+        "junction12",
+        "junction3",
+        "portal_staff_washroom_f",
+        "portal_theatre_2"
+      ],
+      "roomNumber": "junction"
+    },
+    "staff_washroom_m": {
+      "id": "staff_washroom_m",
+      "type": "junction",
+      "floor": 1,
+      "x": 330,
+      "y": 542.5999984741211,
+      "neighbors": [],
+      "roomNumber": "male staff washroom"
+    },
+    "junction12": {
+      "id": "junction12",
+      "type": "junction",
+      "floor": 1,
+      "x": 334,
+      "y": 403.6000061035156,
+      "neighbors": [
+        "portal_servery",
+        "portal_cafetorium",
+        "junction3"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction14": {
+      "id": "junction14",
+      "type": "junction",
+      "floor": 1,
+      "x": 424,
+      "y": 647,
+      "neighbors": [
+        "junction13",
+        "elevator",
+        "portal_main_office",
+        "portal_mail_room",
+        "portal_pit_1"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction15": {
+      "id": "junction15",
+      "type": "junction",
+      "floor": 1,
+      "x": 375,
+      "y": 645,
+      "neighbors": [
+        "portal_pit_1"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction16": {
+      "id": "junction16",
+      "type": "junction",
+      "floor": 1,
+      "x": 661,
+      "y": 602,
+      "neighbors": [
+        "junction10",
+        "stairs_left_1"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction17": {
+      "id": "junction17",
+      "type": "junction",
+      "floor": 1,
+      "x": 610,
+      "y": 588,
+      "neighbors": [
+        "junction11",
+        "stairs_left_1"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction_out1": {
+      "id": "junction_out1",
+      "type": "junction",
+      "floor": 1,
+      "x": 741,
+      "y": 120,
+      "neighbors": [
+        "junction_out2"
+      ],
+      "roomNumber": "junction"
+    },
+    "junction_out2": {
+      "id": "junction_out2",
+      "type": "junction",
+      "floor": 1,
+      "x": 741,
+      "y": 2,
+      "neighbors": [
+        "junction_out1",
+        "portal_p6"
+      ],
+      "roomNumber": "junction"
+    },
+    "pit2": {
+      "id": "pit2",
+      "type": "junction",
+      "floor": 1,
+      "x": 575,
+      "y": 585.2000045776367,
+      "neighbors": [
+        "portal_mail_room",
+        "portal_pit_1"
+      ],
+      "roomNumber": "pit"
+    },
+    "street1s": {
+      "id": "street1s",
+      "type": "junction",
+      "floor": 1,
+      "x": 676,
+      "y": 627.8000030517578,
+      "neighbors": [
+        "junction9"
+      ],
+      "roomNumber": "street"
+    },
+    "street2": {
+      "id": "street2",
+      "type": "junction",
+      "floor": 1,
+      "x": 984,
+      "y": 626.8000030517578,
+      "neighbors": [
+        "junction6"
+      ],
+      "roomNumber": "street"
+    },
+    "portal_210": {
+      "id": "portal_210",
+      "type": "junction",
+      "floor": 2,
+      "x": 758,
+      "y": 200,
+      "neighbors": [
+        "junction_B2",
+        "210"
+      ],
+      "hidden": true,
+      "portalFor": "210"
+    },
+    "portal_202": {
+      "id": "portal_202",
+      "type": "junction",
+      "floor": 2,
+      "x": 758,
+      "y": 400,
+      "neighbors": [
+        "junction_B2",
+        "202"
+      ],
+      "hidden": true,
+      "portalFor": "202"
+    },
+    "portal_staff_washroom_f": {
+      "id": "portal_staff_washroom_f",
+      "type": "junction",
+      "floor": 1,
+      "x": 342,
+      "y": 570.1999969482422,
+      "neighbors": [
+        "portal_staff_room",
+        "junction3",
+        "staff_washroom_f"
+      ],
+      "hidden": true,
+      "portalFor": "staff_washroom_f"
+    },
+    "portal_staff_room": {
+      "id": "portal_staff_room",
+      "type": "junction",
+      "floor": 1,
+      "x": 345,
+      "y": 595.1999969482422,
+      "neighbors": [
+        "portal_staff_washroom_f",
+        "junction13",
+        "staff_room"
+      ],
+      "hidden": true,
+      "portalFor": "staff_room"
+    },
+    "portal_custodian": {
+      "id": "portal_custodian",
+      "type": "junction",
+      "floor": 1,
+      "x": 340,
+      "y": 297.2000045776367,
+      "neighbors": [
+        "junction1",
+        "junction2",
+        "custodian"
+      ],
+      "hidden": true,
+      "portalFor": "custodian"
+    },
+    "portal_servery": {
+      "id": "portal_servery",
+      "type": "junction",
+      "floor": 1,
+      "x": 342,
+      "y": 349.2000045776367,
+      "neighbors": [
+        "junction2",
+        "junction12",
+        "servery"
+      ],
+      "hidden": true,
+      "portalFor": "servery"
+    },
+    "portal_cafetorium": {
+      "id": "portal_cafetorium",
+      "type": "junction",
+      "floor": 1,
+      "x": 314,
+      "y": 431,
+      "neighbors": [
+        "junction12",
+        "cafetorium"
+      ],
+      "hidden": true,
+      "portalFor": "cafetorium"
+    },
+    "portal_guidance_office": {
+      "id": "portal_guidance_office",
+      "type": "junction",
+      "floor": 1,
+      "x": 351,
+      "y": 666.1999969482422,
+      "neighbors": [
+        "junction13",
+        "guidance_office"
+      ],
+      "hidden": true,
+      "portalFor": "guidance_office"
+    },
+    "portal_main_office": {
+      "id": "portal_main_office",
+      "type": "junction",
+      "floor": 1,
+      "x": 452,
+      "y": 664.1999969482422,
+      "neighbors": [
+        "junction14",
+        "main_office"
+      ],
+      "hidden": true,
+      "portalFor": "main_office"
+    },
+    "portal_mail_room": {
+      "id": "portal_mail_room",
+      "type": "junction",
+      "floor": 1,
+      "x": 532,
+      "y": 647.1999969482422,
+      "neighbors": [
+        "junction14",
+        "pit2",
+        "mail_room"
+      ],
+      "hidden": true,
+      "portalFor": "mail_room"
+    },
+    "portal_pit_1": {
+      "id": "portal_pit_1",
+      "type": "junction",
+      "floor": 1,
+      "x": 403,
+      "y": 585.8000030517578,
+      "neighbors": [
+        "junction15",
+        "pit2",
+        "junction14",
+        "pit_1"
+      ],
+      "hidden": true,
+      "portalFor": "pit_1"
+    },
+    "portal_theatre_2": {
+      "id": "portal_theatre_2",
+      "type": "junction",
+      "floor": 1,
+      "x": 426,
+      "y": 542,
+      "neighbors": [
+        "junction3",
+        "junction11",
+        "theatre_2"
+      ],
+      "hidden": true,
+      "portalFor": "theatre_2"
+    },
+    "portal_gym6_small": {
+      "id": "portal_gym6_small",
+      "type": "junction",
+      "floor": 1,
+      "x": 654,
+      "y": 545,
+      "neighbors": [
+        "junction11",
+        "junction10",
+        "gym6_small"
+      ],
+      "hidden": true,
+      "portalFor": "gym6_small"
+    },
+    "portal_gym5_big": {
+      "id": "portal_gym5_big",
+      "type": "junction",
+      "floor": 1,
+      "x": 734,
+      "y": 544,
+      "neighbors": [
+        "junction10",
+        "portal_gym4_big",
+        "gym5_big"
+      ],
+      "hidden": true,
+      "portalFor": "gym5_big"
+    },
+    "portal_washroom_f2": {
+      "id": "portal_washroom_f2",
+      "type": "junction",
+      "floor": 1,
+      "x": 623,
+      "y": 660.1999969482422,
+      "neighbors": [
+        "junction9",
+        "washroom_f2"
+      ],
+      "hidden": true,
+      "portalFor": "washroom_f2"
+    },
+    "portal_washroom_m2": {
+      "id": "portal_washroom_m2",
+      "type": "junction",
+      "floor": 1,
+      "x": 657,
+      "y": 663.1999969482422,
+      "neighbors": [
+        "junction9",
+        "portal_109_foods",
+        "washroom_m2"
+      ],
+      "hidden": true,
+      "portalFor": "washroom_m2"
+    },
+    "portal_109_foods": {
+      "id": "portal_109_foods",
+      "type": "junction",
+      "floor": 1,
+      "x": 650,
+      "y": 732.1999969482422,
+      "neighbors": [
+        "portal_washroom_m2",
+        "junction8",
+        "portal_111",
+        "109_foods"
+      ],
+      "hidden": true,
+      "portalFor": "109_foods"
+    },
+    "portal_111": {
+      "id": "portal_111",
+      "type": "junction",
+      "floor": 1,
+      "x": 760,
+      "y": 730.1999969482422,
+      "neighbors": [
+        "portal_109_foods",
+        "portal_110",
+        "111"
+      ],
+      "hidden": true,
+      "portalFor": "111"
+    },
+    "portal_110": {
+      "id": "portal_110",
+      "type": "junction",
+      "floor": 1,
+      "x": 779,
+      "y": 731.1999969482422,
+      "neighbors": [
+        "portal_111",
+        "portal_112",
+        "110"
+      ],
+      "hidden": true,
+      "portalFor": "110"
+    },
+    "portal_112": {
+      "id": "portal_112",
+      "type": "junction",
+      "floor": 1,
+      "x": 861,
+      "y": 730.1999969482422,
+      "neighbors": [
+        "portal_110",
+        "portal_112",
+        "112"
+      ],
+      "hidden": true,
+      "portalFor": "112"
+    },
+    "portal_115": {
+      "id": "portal_115",
+      "type": "junction",
+      "floor": 1,
+      "x": 987,
+      "y": 731.1999969482422,
+      "neighbors": [
+        "portal_113",
+        "portal_117_techdesign",
+        "115"
+      ],
+      "hidden": true,
+      "portalFor": "115"
+    },
+    "portal_113": {
+      "id": "portal_113",
+      "type": "junction",
+      "floor": 1,
+      "x": 874,
+      "y": 730.1999969482422,
+      "neighbors": [
+        "portal_115",
+        "113"
+      ],
+      "hidden": true,
+      "portalFor": "113"
+    },
+    "portal_117_techdesign": {
+      "id": "portal_117_techdesign",
+      "type": "junction",
+      "floor": 1,
+      "x": 1021,
+      "y": 731.1999969482422,
+      "neighbors": [
+        "portal_115",
+        "portal_117_techdesign",
+        "portal_119",
+        "117_techdesign"
+      ],
+      "hidden": true,
+      "portalFor": "117_techdesign"
+    },
+    "portal_119": {
+      "id": "portal_119",
+      "type": "junction",
+      "floor": 1,
+      "x": 1020,
+      "y": 663.1999969482422,
+      "neighbors": [
+        "portal_117_techdesign",
+        "junction6",
+        "119"
+      ],
+      "hidden": true,
+      "portalFor": "119"
+    },
+    "portal_107": {
+      "id": "portal_107",
+      "type": "junction",
+      "floor": 1,
+      "x": 979,
+      "y": 645.1999969482422,
+      "neighbors": [
+        "junction6",
+        "portal_wolf_den",
+        "107",
+        "portal_105"
+      ],
+      "hidden": true,
+      "portalFor": "107"
+    },
+    "portal_wolf_den": {
+      "id": "portal_wolf_den",
+      "type": "junction",
+      "floor": 1,
+      "x": 935,
+      "y": 617,
+      "neighbors": [
+        "portal_107",
+        "portal_105",
+        "wolf_den"
+      ],
+      "hidden": true,
+      "portalFor": "wolf_den"
+    },
+    "portal_105": {
+      "id": "portal_105",
+      "type": "junction",
+      "floor": 1,
+      "x": 910,
+      "y": 647.1999969482422,
+      "neighbors": [
+        "portal_wolf_den",
+        "portal_103_studco",
+        "105",
+        "portal_107"
+      ],
+      "hidden": true,
+      "portalFor": "105"
+    },
+    "portal_103_studco": {
+      "id": "portal_103_studco",
+      "type": "junction",
+      "floor": 1,
+      "x": 850,
+      "y": 647.1999969482422,
+      "neighbors": [
+        "portal_105",
+        "portal_101_business",
+        "103_studco"
+      ],
+      "hidden": true,
+      "portalFor": "103_studco"
+    },
+    "portal_101_business": {
+      "id": "portal_101_business",
+      "type": "junction",
+      "floor": 1,
+      "x": 776,
+      "y": 647.1999969482422,
+      "neighbors": [
+        "portal_103_studco",
+        "junction9",
+        "101_business"
+      ],
+      "hidden": true,
+      "portalFor": "101_business"
+    },
+    "portal_gym4_big": {
+      "id": "portal_gym4_big",
+      "type": "junction",
+      "floor": 1,
+      "x": 954,
+      "y": 543,
+      "neighbors": [
+        "portal_gym5_big",
+        "portal_121",
+        "gym4_big"
+      ],
+      "hidden": true,
+      "portalFor": "gym4_big"
+    },
+    "portal_121": {
+      "id": "portal_121",
+      "type": "junction",
+      "floor": 1,
+      "x": 1015,
+      "y": 550,
+      "neighbors": [
+        "portal_gym4_big",
+        "junction6",
+        "portal_121",
+        "portal_123",
+        "portal_125_coop",
+        "121"
+      ],
+      "hidden": true,
+      "portalFor": "121"
+    },
+    "portal_123": {
+      "id": "portal_123",
+      "type": "junction",
+      "floor": 1,
+      "x": 1015,
+      "y": 531,
+      "neighbors": [
+        "portal_121",
+        "123"
+      ],
+      "hidden": true,
+      "portalFor": "123"
+    },
+    "portal_125_coop": {
+      "id": "portal_125_coop",
+      "type": "junction",
+      "floor": 1,
+      "x": 1017,
+      "y": 487,
+      "neighbors": [
+        "portal_121",
+        "portal_changeroom_m",
+        "125_coop"
+      ],
+      "hidden": true,
+      "portalFor": "125_coop"
+    },
+    "portal_changeroom_m": {
+      "id": "portal_changeroom_m",
+      "type": "junction",
+      "floor": 1,
+      "x": 1016,
+      "y": 402,
+      "neighbors": [
+        "portal_125_coop",
+        "portal_washroom_m1",
+        "changeroom_m"
+      ],
+      "hidden": true,
+      "portalFor": "changeroom_m"
+    },
+    "portal_washroom_m1": {
+      "id": "portal_washroom_m1",
+      "type": "junction",
+      "floor": 1,
+      "x": 1017,
+      "y": 348,
+      "neighbors": [
+        "portal_changeroom_m",
+        "junction4",
+        "washroom_m1"
+      ],
+      "hidden": true,
+      "portalFor": "washroom_m1"
+    },
+    "portal_changeroom_f": {
+      "id": "portal_changeroom_f",
+      "type": "junction",
+      "floor": 1,
+      "x": 1070,
+      "y": 325,
+      "neighbors": [
+        "junction4",
+        "changeroom_f"
+      ],
+      "hidden": true,
+      "portalFor": "changeroom_f"
+    },
+    "portal_washroom_f1": {
+      "id": "portal_washroom_f1",
+      "type": "junction",
+      "floor": 1,
+      "x": 979,
+      "y": 325,
+      "neighbors": [
+        "junction4",
+        "portal_fitness_centre",
+        "washroom_f1"
+      ],
+      "hidden": true,
+      "portalFor": "washroom_f1"
+    },
+    "portal_fitness_centre": {
+      "id": "portal_fitness_centre",
+      "type": "junction",
+      "floor": 1,
+      "x": 939,
+      "y": 312,
+      "neighbors": [
+        "portal_washroom_f1",
+        "portal_gym3_big",
+        "fitness_centre"
+      ],
+      "hidden": true,
+      "portalFor": "fitness_centre"
+    },
+    "portal_gym3_big": {
+      "id": "portal_gym3_big",
+      "type": "junction",
+      "floor": 1,
+      "x": 855,
+      "y": 340,
+      "neighbors": [
+        "portal_fitness_centre",
+        "portal_131_woodshop",
+        "gym3_big"
+      ],
+      "hidden": true,
+      "portalFor": "gym3_big"
+    },
+    "portal_131_woodshop": {
+      "id": "portal_131_woodshop",
+      "type": "junction",
+      "floor": 1,
+      "x": 812,
+      "y": 324,
+      "neighbors": [
+        "portal_gym3_big",
+        "portal_gym2_big",
+        "131_woodshop"
+      ],
+      "hidden": true,
+      "portalFor": "131_woodshop"
+    },
+    "portal_gym2_big": {
+      "id": "portal_gym2_big",
+      "type": "junction",
+      "floor": 1,
+      "x": 730,
+      "y": 342,
+      "neighbors": [
+        "portal_131_woodshop",
+        "portal_133",
+        "gym2_big"
+      ],
+      "hidden": true,
+      "portalFor": "gym2_big"
+    },
+    "portal_133": {
+      "id": "portal_133",
+      "type": "junction",
+      "floor": 1,
+      "x": 696,
+      "y": 320,
+      "neighbors": [
+        "portal_gym2_big",
+        "portal_135_commtech",
+        "133"
+      ],
+      "hidden": true,
+      "portalFor": "133"
+    },
+    "portal_135_commtech": {
+      "id": "portal_135_commtech",
+      "type": "junction",
+      "floor": 1,
+      "x": 644,
+      "y": 322,
+      "neighbors": [
+        "portal_133",
+        "135_commtech"
+      ],
+      "hidden": true,
+      "portalFor": "135_commtech"
+    },
+    "portal_gym1_small": {
+      "id": "portal_gym1_small",
+      "type": "junction",
+      "floor": 1,
+      "x": 655,
+      "y": 338,
+      "neighbors": [
+        "portal_137_vocal",
+        "gym1_small"
+      ],
+      "hidden": true,
+      "portalFor": "gym1_small"
+    },
+    "portal_137_vocal": {
+      "id": "portal_137_vocal",
+      "type": "junction",
+      "floor": 1,
+      "x": 514,
+      "y": 325,
+      "neighbors": [
+        "portal_gym1_small",
+        "portal_137_vocal",
+        "portal_139_music",
+        "137_vocal"
+      ],
+      "hidden": true,
+      "portalFor": "137_vocal"
+    },
+    "portal_139_music": {
+      "id": "portal_139_music",
+      "type": "junction",
+      "floor": 1,
+      "x": 449,
+      "y": 325,
+      "neighbors": [
+        "portal_137_vocal",
+        "junction2",
+        "139_music"
+      ],
+      "hidden": true,
+      "portalFor": "139_music"
+    },
+    "portal_142_art": {
+      "id": "portal_142_art",
+      "type": "junction",
+      "floor": 1,
+      "x": 405,
+      "y": 227.20000076293945,
+      "neighbors": [
+        "junction1",
+        "portal_144_art",
+        "142_art"
+      ],
+      "hidden": true,
+      "portalFor": "142_art"
+    },
+    "portal_144_art": {
+      "id": "portal_144_art",
+      "type": "junction",
+      "floor": 1,
+      "x": 570,
+      "y": 227.20000076293945,
+      "neighbors": [
+        "portal_142_art",
+        "144_art"
+      ],
+      "hidden": true,
+      "portalFor": "144_art"
+    },
+    "portal_p8": {
+      "id": "portal_p8",
+      "type": "junction",
+      "floor": 1,
+      "x": 277,
+      "y": 144,
+      "neighbors": [
+        "junction1",
+        "portal_p7",
+        "p8"
+      ],
+      "hidden": true,
+      "portalFor": "p8"
+    },
+    "portal_p7": {
+      "id": "portal_p7",
+      "type": "junction",
+      "floor": 1,
+      "x": 384,
+      "y": 119,
+      "neighbors": [
+        "portal_p8",
+        "portal_p5",
+        "p7"
+      ],
+      "hidden": true,
+      "portalFor": "p7"
+    },
+    "portal_p5": {
+      "id": "portal_p5",
+      "type": "junction",
+      "floor": 1,
+      "x": 780,
+      "y": 121,
+      "neighbors": [
+        "portal_p7",
+        "portal_p4",
+        "p5"
+      ],
+      "hidden": true,
+      "portalFor": "p5"
+    },
+    "portal_p4": {
+      "id": "portal_p4",
+      "type": "junction",
+      "floor": 1,
+      "x": 891,
+      "y": 119,
+      "neighbors": [
+        "portal_p5",
+        "portal_p1",
+        "p4"
+      ],
+      "hidden": true,
+      "portalFor": "p4"
+    },
+    "portal_p1": {
+      "id": "portal_p1",
+      "type": "junction",
+      "floor": 1,
+      "x": 1003,
+      "y": 118,
+      "neighbors": [
+        "portal_p4",
+        "p1"
+      ],
+      "hidden": true,
+      "portalFor": "p1"
+    },
+    "portal_p6": {
+      "id": "portal_p6",
+      "type": "junction",
+      "floor": 1,
+      "x": 859,
+      "y": 0,
+      "neighbors": [
+        "junction_out2",
+        "portal_p3",
+        "p6"
+      ],
+      "hidden": true,
+      "portalFor": "p6"
+    },
+    "portal_p3": {
+      "id": "portal_p3",
+      "type": "junction",
+      "floor": 1,
+      "x": 970,
+      "y": 0,
+      "neighbors": [
+        "portal_p6",
+        "portal_p2",
+        "p3"
+      ],
+      "hidden": true,
+      "portalFor": "p3"
+    },
+    "portal_p2": {
+      "id": "portal_p2",
+      "type": "junction",
+      "floor": 1,
+      "x": 1084,
+      "y": 1,
+      "neighbors": [
+        "portal_p3",
+        "p2"
+      ],
+      "hidden": true,
+      "portalFor": "p2"
+    }
+  },
+  "edges": [
+    {
+      "from": "stair_2_1",
+      "to": "junction_B2",
+      "distance": 12,
+      "via": "hallway",
+      "segmentId": "seg_stair2_B2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction_B2",
+      "to": "stair_2_1",
+      "distance": 12,
+      "via": "hallway",
+      "segmentId": "seg_B2_stair2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction_B2",
+      "to": "portal_210",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_B2_210",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_210",
+      "to": "junction_B2",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_210_B2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction_B2",
+      "to": "portal_202",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_B2_202",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_202",
+      "to": "junction_B2",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_202_B2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "elev_2",
+      "to": "junction_B2",
+      "distance": 12,
+      "via": "hallway",
+      "segmentId": "seg_elev2_B2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction_B2",
+      "to": "elev_2",
+      "distance": 12,
+      "via": "hallway",
+      "segmentId": "seg_B2_elev2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_staff_washroom_f",
+      "to": "portal_staff_room",
+      "distance": 1,
+      "via": "hallway",
+      "segmentId": "seg_staff_washroom_f_staff_room",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_staff_room",
+      "to": "portal_staff_washroom_f",
+      "distance": 1,
+      "via": "hallway",
+      "segmentId": "seg_staff_room_staff_washroom_f",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction1",
+      "to": "portal_custodian",
+      "distance": 10.5,
+      "via": "hallway",
+      "segmentId": "seg_junction1_custodian",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_custodian",
+      "to": "junction1",
+      "distance": 10.5,
+      "via": "hallway",
+      "segmentId": "seg_custodian_junction1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_custodian",
+      "to": "junction2",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_custodian_junction2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction2",
+      "to": "portal_custodian",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_junction2_custodian",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction2",
+      "to": "portal_servery",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_junction2_servery",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_servery",
+      "to": "junction2",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_servery_junction2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_servery",
+      "to": "junction12",
+      "distance": 10.5,
+      "via": "hallway",
+      "segmentId": "seg_servery_junction12",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction12",
+      "to": "portal_servery",
+      "distance": 10.5,
+      "via": "hallway",
+      "segmentId": "seg_junction12_servery",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_cafetorium",
+      "to": "junction12",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_cafetorium_junction12",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction12",
+      "to": "portal_cafetorium",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_junction12_cafetorium",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction12",
+      "to": "junction3",
+      "distance": 14,
+      "via": "hallway",
+      "segmentId": "seg_junction12_junction3",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction3",
+      "to": "junction12",
+      "distance": 14,
+      "via": "hallway",
+      "segmentId": "seg_junction3_junction12",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction3",
+      "to": "junction3",
+      "distance": 3.5,
+      "via": "hallway",
+      "segmentId": "seg_junction3_junction3",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction3",
+      "to": "junction3",
+      "distance": 3.5,
+      "via": "hallway",
+      "segmentId": "seg_junction3_junction3",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_staff_washroom_f",
+      "to": "junction3",
+      "distance": 3.5,
+      "via": "hallway",
+      "segmentId": "seg_staff_washroom_f_junction3",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction3",
+      "to": "portal_staff_washroom_f",
+      "distance": 3.5,
+      "via": "hallway",
+      "segmentId": "seg_junction3_staff_washroom_f",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_staff_washroom_f",
+      "to": "portal_staff_room",
+      "distance": 3.5,
+      "via": "hallway",
+      "segmentId": "seg_staff_washroom_f_staff_room",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_staff_room",
+      "to": "portal_staff_washroom_f",
+      "distance": 3.5,
+      "via": "hallway",
+      "segmentId": "seg_staff_room_staff_washroom_f",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_staff_room",
+      "to": "junction13",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_staff_room_junction13",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction13",
+      "to": "portal_staff_room",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_junction13_staff_room",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction13",
+      "to": "stair_front2",
+      "distance": 3.5,
+      "via": "hallway",
+      "segmentId": "seg_junction13_stair_front2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "stair_front2",
+      "to": "junction13",
+      "distance": 3.5,
+      "via": "hallway",
+      "segmentId": "seg_stair_front2_junction13",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "stair_front1",
+      "to": "junction13",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_stair_front1_junction13",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction13",
+      "to": "stair_front1",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_junction13_stair_front1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction13",
+      "to": "portal_guidance_office",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_junction13_guidance_office",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_guidance_office",
+      "to": "junction13",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_guidance_office_junction13",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction13",
+      "to": "junction14",
+      "distance": 10.5,
+      "via": "hallway",
+      "segmentId": "seg_junction13_junction14",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction14",
+      "to": "junction13",
+      "distance": 10.5,
+      "via": "hallway",
+      "segmentId": "seg_junction14_junction13",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction14",
+      "to": "elevator",
+      "distance": 3,
+      "via": "hallway",
+      "segmentId": "seg_junction14_elevator",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "elevator",
+      "to": "junction14",
+      "distance": 3,
+      "via": "hallway",
+      "segmentId": "seg_elevator_junction14",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction14",
+      "to": "portal_main_office",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_junction14_main_office",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_main_office",
+      "to": "junction14",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_main_office_junction14",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction14",
+      "to": "portal_mail_room",
+      "distance": 9,
+      "via": "hallway",
+      "segmentId": "seg_junction14_mail_room",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_mail_room",
+      "to": "junction14",
+      "distance": 9,
+      "via": "hallway",
+      "segmentId": "seg_mail_room_junction14",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction15",
+      "to": "portal_pit_1",
+      "distance": 10,
+      "via": "hallway",
+      "segmentId": "seg_junction15_pit_1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_pit_1",
+      "to": "junction15",
+      "distance": 10,
+      "via": "hallway",
+      "segmentId": "seg_pit_1_junction15",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction3",
+      "to": "portal_theatre_2",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_junction3_theatre_2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_theatre_2",
+      "to": "junction3",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_theatre_2_junction3",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_theatre_2",
+      "to": "junction11",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_theatre_2_junction11",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction11",
+      "to": "portal_theatre_2",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_junction11_theatre_2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction11",
+      "to": "portal_gym6_small",
+      "distance": 3,
+      "via": "hallway",
+      "segmentId": "seg_junction11_gym6_small",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_gym6_small",
+      "to": "junction11",
+      "distance": 3,
+      "via": "hallway",
+      "segmentId": "seg_gym6_small_junction11",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_gym6_small",
+      "to": "junction10",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_gym6_small_junction10",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction10",
+      "to": "portal_gym6_small",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_junction10_gym6_small",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction10",
+      "to": "portal_gym5_big",
+      "distance": 6,
+      "via": "hallway",
+      "segmentId": "seg_junction10_gym5_big",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_gym5_big",
+      "to": "junction10",
+      "distance": 6,
+      "via": "hallway",
+      "segmentId": "seg_gym5_big_junction10",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction11",
+      "to": "junction17",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_junction11_junction17",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction17",
+      "to": "junction11",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_junction17_junction11",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction10",
+      "to": "junction16",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_junction10_junction16",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction16",
+      "to": "junction10",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_junction16_junction10",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction16",
+      "to": "stairs_left_1",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_junction16_stairs_left_1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "stairs_left_1",
+      "to": "junction16",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_stairs_left_1_junction16",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction17",
+      "to": "stairs_left_1",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_junction17_stairs_left_1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "stairs_left_1",
+      "to": "junction17",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_stairs_left_1_junction17",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "stairs_left_1",
+      "to": "junction9",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_stairs_left_1_junction9",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction9",
+      "to": "stairs_left_1",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_junction9_stairs_left_1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction9",
+      "to": "portal_washroom_f2",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_junction9_washroom_f2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_washroom_f2",
+      "to": "junction9",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_washroom_f2_junction9",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_washroom_m2",
+      "to": "junction9",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_washroom_m2_junction9",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction9",
+      "to": "portal_washroom_m2",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_junction9_washroom_m2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_washroom_m2",
+      "to": "portal_109_foods",
+      "distance": 9,
+      "via": "hallway",
+      "segmentId": "seg_washroom_m2_109_foods",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_109_foods",
+      "to": "portal_washroom_m2",
+      "distance": 9,
+      "via": "hallway",
+      "segmentId": "seg_109_foods_washroom_m2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction8",
+      "to": "stairs_right_1",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_junction8_stairs_right_1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "stairs_right_1",
+      "to": "junction8",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_stairs_right_1_junction8",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction8",
+      "to": "portal_109_foods",
+      "distance": 3,
+      "via": "hallway",
+      "segmentId": "seg_junction8_109_foods",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_109_foods",
+      "to": "junction8",
+      "distance": 3,
+      "via": "hallway",
+      "segmentId": "seg_109_foods_junction8",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_109_foods",
+      "to": "portal_111",
+      "distance": 11,
+      "via": "hallway",
+      "segmentId": "seg_109_foods_111",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_111",
+      "to": "portal_109_foods",
+      "distance": 11,
+      "via": "hallway",
+      "segmentId": "seg_111_109_foods",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_111",
+      "to": "portal_110",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_111_110",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_110",
+      "to": "portal_111",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_110_111",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_110",
+      "to": "portal_112",
+      "distance": 12,
+      "via": "hallway",
+      "segmentId": "seg_110_112",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_112",
+      "to": "portal_110",
+      "distance": 12,
+      "via": "hallway",
+      "segmentId": "seg_112_110",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_115",
+      "to": "portal_113",
+      "distance": 1212,
+      "via": "hallway",
+      "segmentId": "seg_115_113",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_113",
+      "to": "portal_115",
+      "distance": 1212,
+      "via": "hallway",
+      "segmentId": "seg_113_115",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_112",
+      "to": "portal_112",
+      "distance": 122,
+      "via": "hallway",
+      "segmentId": "seg_112_112",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_112",
+      "to": "portal_112",
+      "distance": 122,
+      "via": "hallway",
+      "segmentId": "seg_112_112",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_115",
+      "to": "portal_117_techdesign",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_115_117_techdesign",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_117_techdesign",
+      "to": "portal_115",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_117_techdesign_115",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_117_techdesign",
+      "to": "portal_117_techdesign",
+      "distance": 1,
+      "via": "hallway",
+      "segmentId": "seg_117_techdesign_117_techdesign",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_117_techdesign",
+      "to": "portal_117_techdesign",
+      "distance": 1,
+      "via": "hallway",
+      "segmentId": "seg_117_techdesign_117_techdesign",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_117_techdesign",
+      "to": "portal_119",
+      "distance": 5,
+      "via": "hallway",
+      "segmentId": "seg_117_techdesign_119",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_119",
+      "to": "portal_117_techdesign",
+      "distance": 5,
+      "via": "hallway",
+      "segmentId": "seg_119_117_techdesign",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_119",
+      "to": "junction6",
+      "distance": 5,
+      "via": "hallway",
+      "segmentId": "seg_119_junction6",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction6",
+      "to": "portal_119",
+      "distance": 5,
+      "via": "hallway",
+      "segmentId": "seg_junction6_119",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction6",
+      "to": "portal_107",
+      "distance": 5,
+      "via": "hallway",
+      "segmentId": "seg_junction6_107",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_107",
+      "to": "junction6",
+      "distance": 5,
+      "via": "hallway",
+      "segmentId": "seg_107_junction6",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_107",
+      "to": "portal_wolf_den",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_107_wolf_den",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_wolf_den",
+      "to": "portal_107",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_wolf_den_107",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_105",
+      "to": "portal_wolf_den",
+      "distance": 5,
+      "via": "hallway",
+      "segmentId": "seg_105_wolf_den",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_wolf_den",
+      "to": "portal_105",
+      "distance": 5,
+      "via": "hallway",
+      "segmentId": "seg_wolf_den_105",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_105",
+      "to": "portal_103_studco",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_105_103_studco",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_103_studco",
+      "to": "portal_105",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_103_studco_105",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_103_studco",
+      "to": "portal_101_business",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_103_studco_101_business",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_101_business",
+      "to": "portal_103_studco",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_101_business_103_studco",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_101_business",
+      "to": "junction9",
+      "distance": 13,
+      "via": "hallway",
+      "segmentId": "seg_101_business_junction9",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction9",
+      "to": "portal_101_business",
+      "distance": 13,
+      "via": "hallway",
+      "segmentId": "seg_junction9_101_business",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_gym5_big",
+      "to": "portal_gym4_big",
+      "distance": 24,
+      "via": "hallway",
+      "segmentId": "seg_gym5_big_gym4_big",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_gym4_big",
+      "to": "portal_gym5_big",
+      "distance": 24,
+      "via": "hallway",
+      "segmentId": "seg_gym4_big_gym5_big",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_gym4_big",
+      "to": "portal_121",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_gym4_big_121",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_121",
+      "to": "portal_gym4_big",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_121_gym4_big",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_121",
+      "to": "junction6",
+      "distance": 10,
+      "via": "hallway",
+      "segmentId": "seg_121_junction6",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction6",
+      "to": "portal_121",
+      "distance": 10,
+      "via": "hallway",
+      "segmentId": "seg_junction6_121",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_121",
+      "to": "portal_121",
+      "distance": 1,
+      "via": "hallway",
+      "segmentId": "seg_121_121",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_121",
+      "to": "portal_121",
+      "distance": 1,
+      "via": "hallway",
+      "segmentId": "seg_121_121",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_121",
+      "to": "portal_123",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_121_123",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_123",
+      "to": "portal_121",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_123_121",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_125_coop",
+      "to": "portal_121",
+      "distance": 6,
+      "via": "hallway",
+      "segmentId": "seg_125_coop_121",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_121",
+      "to": "portal_125_coop",
+      "distance": 6,
+      "via": "hallway",
+      "segmentId": "seg_121_125_coop",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_125_coop",
+      "to": "portal_changeroom_m",
+      "distance": 14,
+      "via": "hallway",
+      "segmentId": "seg_125_coop_changeroom_m",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_changeroom_m",
+      "to": "portal_125_coop",
+      "distance": 14,
+      "via": "hallway",
+      "segmentId": "seg_changeroom_m_125_coop",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_changeroom_m",
+      "to": "portal_washroom_m1",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_changeroom_m_washroom_m1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_washroom_m1",
+      "to": "portal_changeroom_m",
+      "distance": 7,
+      "via": "hallway",
+      "segmentId": "seg_washroom_m1_changeroom_m",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_washroom_m1",
+      "to": "junction4",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_washroom_m1_junction4",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction4",
+      "to": "portal_washroom_m1",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_junction4_washroom_m1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction4",
+      "to": "portal_changeroom_f",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_junction4_changeroom_f",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_changeroom_f",
+      "to": "junction4",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_changeroom_f_junction4",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction4",
+      "to": "portal_washroom_f1",
+      "distance": 3.5,
+      "via": "hallway",
+      "segmentId": "seg_junction4_washroom_f1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_washroom_f1",
+      "to": "junction4",
+      "distance": 3.5,
+      "via": "hallway",
+      "segmentId": "seg_washroom_f1_junction4",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_washroom_f1",
+      "to": "portal_fitness_centre",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_washroom_f1_fitness_centre",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_fitness_centre",
+      "to": "portal_washroom_f1",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_fitness_centre_washroom_f1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_fitness_centre",
+      "to": "portal_gym3_big",
+      "distance": 4.5,
+      "via": "hallway",
+      "segmentId": "seg_fitness_centre_gym3_big",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_gym3_big",
+      "to": "portal_fitness_centre",
+      "distance": 4.5,
+      "via": "hallway",
+      "segmentId": "seg_gym3_big_fitness_centre",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_gym3_big",
+      "to": "portal_131_woodshop",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_gym3_big_131_woodshop",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_131_woodshop",
+      "to": "portal_gym3_big",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_131_woodshop_gym3_big",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_131_woodshop",
+      "to": "portal_gym2_big",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_131_woodshop_gym2_big",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_gym2_big",
+      "to": "portal_131_woodshop",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_gym2_big_131_woodshop",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_gym2_big",
+      "to": "portal_133",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_gym2_big_133",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_133",
+      "to": "portal_gym2_big",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_133_gym2_big",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_133",
+      "to": "portal_135_commtech",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_133_135_commtech",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_135_commtech",
+      "to": "portal_133",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_135_commtech_133",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_gym1_small",
+      "to": "portal_137_vocal",
+      "distance": 18,
+      "via": "hallway",
+      "segmentId": "seg_gym1_small_137_vocal",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_137_vocal",
+      "to": "portal_gym1_small",
+      "distance": 18,
+      "via": "hallway",
+      "segmentId": "seg_137_vocal_gym1_small",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_137_vocal",
+      "to": "portal_137_vocal",
+      "distance": 1,
+      "via": "hallway",
+      "segmentId": "seg_137_vocal_137_vocal",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_137_vocal",
+      "to": "portal_137_vocal",
+      "distance": 1,
+      "via": "hallway",
+      "segmentId": "seg_137_vocal_137_vocal",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_139_music",
+      "to": "portal_137_vocal",
+      "distance": 6,
+      "via": "hallway",
+      "segmentId": "seg_139_music_137_vocal",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_137_vocal",
+      "to": "portal_139_music",
+      "distance": 6,
+      "via": "hallway",
+      "segmentId": "seg_137_vocal_139_music",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_139_music",
+      "to": "junction2",
+      "distance": 14,
+      "via": "hallway",
+      "segmentId": "seg_139_music_junction2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction2",
+      "to": "portal_139_music",
+      "distance": 14,
+      "via": "hallway",
+      "segmentId": "seg_junction2_139_music",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction1",
+      "to": "portal_142_art",
+      "distance": 5,
+      "via": "hallway",
+      "segmentId": "seg_junction1_142_art",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_142_art",
+      "to": "junction1",
+      "distance": 5,
+      "via": "hallway",
+      "segmentId": "seg_142_art_junction1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_142_art",
+      "to": "portal_144_art",
+      "distance": 18,
+      "via": "hallway",
+      "segmentId": "seg_142_art_144_art",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_144_art",
+      "to": "portal_142_art",
+      "distance": 18,
+      "via": "hallway",
+      "segmentId": "seg_144_art_142_art",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction6",
+      "to": "stair_back2",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_junction6_stair_back2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "stair_back2",
+      "to": "junction6",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_stair_back2_junction6",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "stair_back1",
+      "to": "junction6",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_stair_back1_junction6",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction6",
+      "to": "stair_back1",
+      "distance": 8,
+      "via": "hallway",
+      "segmentId": "seg_junction6_stair_back1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p8",
+      "to": "junction1",
+      "distance": 15,
+      "via": "hallway",
+      "segmentId": "seg_p8_junction1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction1",
+      "to": "portal_p8",
+      "distance": 15,
+      "via": "hallway",
+      "segmentId": "seg_junction1_p8",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p8",
+      "to": "portal_p7",
+      "distance": 13,
+      "via": "hallway",
+      "segmentId": "seg_p8_p7",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p7",
+      "to": "portal_p8",
+      "distance": 13,
+      "via": "hallway",
+      "segmentId": "seg_p7_p8",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p7",
+      "to": "portal_p5",
+      "distance": 37,
+      "via": "hallway",
+      "segmentId": "seg_p7_p5",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p5",
+      "to": "portal_p7",
+      "distance": 37,
+      "via": "hallway",
+      "segmentId": "seg_p5_p7",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p5",
+      "to": "portal_p4",
+      "distance": 11,
+      "via": "hallway",
+      "segmentId": "seg_p5_p4",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p4",
+      "to": "portal_p5",
+      "distance": 11,
+      "via": "hallway",
+      "segmentId": "seg_p4_p5",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p4",
+      "to": "portal_p1",
+      "distance": 11,
+      "via": "hallway",
+      "segmentId": "seg_p4_p1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p1",
+      "to": "portal_p4",
+      "distance": 11,
+      "via": "hallway",
+      "segmentId": "seg_p1_p4",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction_out1",
+      "to": "junction_out2",
+      "distance": 18,
+      "via": "hallway",
+      "segmentId": "seg_junction_out1_junction_out2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction_out2",
+      "to": "junction_out1",
+      "distance": 18,
+      "via": "hallway",
+      "segmentId": "seg_junction_out2_junction_out1",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction_out2",
+      "to": "portal_p6",
+      "distance": 14,
+      "via": "hallway",
+      "segmentId": "seg_junction_out2_p6",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p6",
+      "to": "junction_out2",
+      "distance": 14,
+      "via": "hallway",
+      "segmentId": "seg_p6_junction_out2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p6",
+      "to": "portal_p3",
+      "distance": 13,
+      "via": "hallway",
+      "segmentId": "seg_p6_p3",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p3",
+      "to": "portal_p6",
+      "distance": 13,
+      "via": "hallway",
+      "segmentId": "seg_p3_p6",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p3",
+      "to": "portal_p2",
+      "distance": 14,
+      "via": "hallway",
+      "segmentId": "seg_p3_p2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_p2",
+      "to": "portal_p3",
+      "distance": 14,
+      "via": "hallway",
+      "segmentId": "seg_p2_p3",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_mail_room",
+      "to": "pit2",
+      "distance": 14,
+      "via": "hallway",
+      "segmentId": "seg_mail_room_pit2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "pit2",
+      "to": "portal_mail_room",
+      "distance": 14,
+      "via": "hallway",
+      "segmentId": "seg_pit2_mail_room",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "pit2",
+      "to": "portal_pit_1",
+      "distance": 14,
+      "via": "stairs",
+      "segmentId": "seg_pit2_pit_1",
+      "wheelchairAccessible": false
+    },
+    {
+      "from": "portal_pit_1",
+      "to": "pit2",
+      "distance": 14,
+      "via": "stairs",
+      "segmentId": "seg_pit_1_pit2",
+      "wheelchairAccessible": false
+    },
+    {
+      "from": "junction14",
+      "to": "portal_pit_1",
+      "distance": 8,
+      "via": "stairs",
+      "segmentId": "seg_junction14_pit_1",
+      "wheelchairAccessible": false
+    },
+    {
+      "from": "portal_pit_1",
+      "to": "junction14",
+      "distance": 8,
+      "via": "stairs",
+      "segmentId": "seg_pit_1_junction14",
+      "wheelchairAccessible": false
+    },
+    {
+      "from": "street1s",
+      "to": "junction9",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_street1s_junction9",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction9",
+      "to": "street1s",
+      "distance": 4,
+      "via": "hallway",
+      "segmentId": "seg_junction9_street1s",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "street2",
+      "to": "junction6",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_street2_junction6",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "junction6",
+      "to": "street2",
+      "distance": 2,
+      "via": "hallway",
+      "segmentId": "seg_junction6_street2",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "105",
+      "to": "portal_105",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_105_portal_105",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_105",
+      "to": "105",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_105_105",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "107",
+      "to": "portal_107",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_107_portal_107",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_107",
+      "to": "107",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_107_107",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "110",
+      "to": "portal_110",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_110_portal_110",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_110",
+      "to": "110",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_110_110",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "111",
+      "to": "portal_111",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_111_portal_111",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_111",
+      "to": "111",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_111_111",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "112",
+      "to": "portal_112",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_112_portal_112",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_112",
+      "to": "112",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_112_112",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "113",
+      "to": "portal_113",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_113_portal_113",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_113",
+      "to": "113",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_113_113",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "115",
+      "to": "portal_115",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_115_portal_115",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_115",
+      "to": "115",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_115_115",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "119",
+      "to": "portal_119",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_119_portal_119",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_119",
+      "to": "119",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_119_119",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "121",
+      "to": "portal_121",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_121_portal_121",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_121",
+      "to": "121",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_121_121",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "123",
+      "to": "portal_123",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_123_portal_123",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_123",
+      "to": "123",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_123_123",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "133",
+      "to": "portal_133",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_133_portal_133",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_133",
+      "to": "133",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_133_133",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "202",
+      "to": "portal_202",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_202_portal_202",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_202",
+      "to": "202",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_202_202",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "210",
+      "to": "portal_210",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_210_portal_210",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_210",
+      "to": "210",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_210_210",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "staff_washroom_f",
+      "to": "portal_staff_washroom_f",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_staff_washroom_f_portal_staff_washroom_f",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_staff_washroom_f",
+      "to": "staff_washroom_f",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_staff_washroom_f_staff_washroom_f",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "staff_room",
+      "to": "portal_staff_room",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_staff_room_portal_staff_room",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_staff_room",
+      "to": "staff_room",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_staff_room_staff_room",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "custodian",
+      "to": "portal_custodian",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_custodian_portal_custodian",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_custodian",
+      "to": "custodian",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_custodian_custodian",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "servery",
+      "to": "portal_servery",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_servery_portal_servery",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_servery",
+      "to": "servery",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_servery_servery",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "cafetorium",
+      "to": "portal_cafetorium",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_cafetorium_portal_cafetorium",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_cafetorium",
+      "to": "cafetorium",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_cafetorium_cafetorium",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "guidance_office",
+      "to": "portal_guidance_office",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_guidance_office_portal_guidance_office",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_guidance_office",
+      "to": "guidance_office",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_guidance_office_guidance_office",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "main_office",
+      "to": "portal_main_office",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_main_office_portal_main_office",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_main_office",
+      "to": "main_office",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_main_office_main_office",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "mail_room",
+      "to": "portal_mail_room",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_mail_room_portal_mail_room",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_mail_room",
+      "to": "mail_room",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_mail_room_mail_room",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "pit_1",
+      "to": "portal_pit_1",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_pit_1_portal_pit_1",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_pit_1",
+      "to": "pit_1",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_pit_1_pit_1",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "theatre_2",
+      "to": "portal_theatre_2",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_theatre_2_portal_theatre_2",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_theatre_2",
+      "to": "theatre_2",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_theatre_2_theatre_2",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "gym6_small",
+      "to": "portal_gym6_small",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_gym6_small_portal_gym6_small",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_gym6_small",
+      "to": "gym6_small",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_gym6_small_gym6_small",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "gym5_big",
+      "to": "portal_gym5_big",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_gym5_big_portal_gym5_big",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_gym5_big",
+      "to": "gym5_big",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_gym5_big_gym5_big",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "washroom_f2",
+      "to": "portal_washroom_f2",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_washroom_f2_portal_washroom_f2",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_washroom_f2",
+      "to": "washroom_f2",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_washroom_f2_washroom_f2",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "washroom_m2",
+      "to": "portal_washroom_m2",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_washroom_m2_portal_washroom_m2",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_washroom_m2",
+      "to": "washroom_m2",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_washroom_m2_washroom_m2",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "109_foods",
+      "to": "portal_109_foods",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_109_foods_portal_109_foods",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_109_foods",
+      "to": "109_foods",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_109_foods_109_foods",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "117_techdesign",
+      "to": "portal_117_techdesign",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_117_techdesign_portal_117_techdesign",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_117_techdesign",
+      "to": "117_techdesign",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_117_techdesign_117_techdesign",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "wolf_den",
+      "to": "portal_wolf_den",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_wolf_den_portal_wolf_den",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_wolf_den",
+      "to": "wolf_den",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_wolf_den_wolf_den",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "103_studco",
+      "to": "portal_103_studco",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_103_studco_portal_103_studco",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_103_studco",
+      "to": "103_studco",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_103_studco_103_studco",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "101_business",
+      "to": "portal_101_business",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_101_business_portal_101_business",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_101_business",
+      "to": "101_business",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_101_business_101_business",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "gym4_big",
+      "to": "portal_gym4_big",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_gym4_big_portal_gym4_big",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_gym4_big",
+      "to": "gym4_big",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_gym4_big_gym4_big",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "125_coop",
+      "to": "portal_125_coop",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_125_coop_portal_125_coop",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_125_coop",
+      "to": "125_coop",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_125_coop_125_coop",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "changeroom_m",
+      "to": "portal_changeroom_m",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_changeroom_m_portal_changeroom_m",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_changeroom_m",
+      "to": "changeroom_m",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_changeroom_m_changeroom_m",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "washroom_m1",
+      "to": "portal_washroom_m1",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_washroom_m1_portal_washroom_m1",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_washroom_m1",
+      "to": "washroom_m1",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_washroom_m1_washroom_m1",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "changeroom_f",
+      "to": "portal_changeroom_f",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_changeroom_f_portal_changeroom_f",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_changeroom_f",
+      "to": "changeroom_f",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_changeroom_f_changeroom_f",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "washroom_f1",
+      "to": "portal_washroom_f1",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_washroom_f1_portal_washroom_f1",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_washroom_f1",
+      "to": "washroom_f1",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_washroom_f1_washroom_f1",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "fitness_centre",
+      "to": "portal_fitness_centre",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_fitness_centre_portal_fitness_centre",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_fitness_centre",
+      "to": "fitness_centre",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_fitness_centre_fitness_centre",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "gym3_big",
+      "to": "portal_gym3_big",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_gym3_big_portal_gym3_big",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_gym3_big",
+      "to": "gym3_big",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_gym3_big_gym3_big",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "131_woodshop",
+      "to": "portal_131_woodshop",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_131_woodshop_portal_131_woodshop",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_131_woodshop",
+      "to": "131_woodshop",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_131_woodshop_131_woodshop",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "gym2_big",
+      "to": "portal_gym2_big",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_gym2_big_portal_gym2_big",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_gym2_big",
+      "to": "gym2_big",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_gym2_big_gym2_big",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "135_commtech",
+      "to": "portal_135_commtech",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_135_commtech_portal_135_commtech",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_135_commtech",
+      "to": "135_commtech",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_135_commtech_135_commtech",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "gym1_small",
+      "to": "portal_gym1_small",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_gym1_small_portal_gym1_small",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_gym1_small",
+      "to": "gym1_small",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_gym1_small_gym1_small",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "137_vocal",
+      "to": "portal_137_vocal",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_137_vocal_portal_137_vocal",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_137_vocal",
+      "to": "137_vocal",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_137_vocal_137_vocal",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "139_music",
+      "to": "portal_139_music",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_139_music_portal_139_music",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_139_music",
+      "to": "139_music",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_139_music_139_music",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "142_art",
+      "to": "portal_142_art",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_142_art_portal_142_art",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_142_art",
+      "to": "142_art",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_142_art_142_art",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "144_art",
+      "to": "portal_144_art",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_144_art_portal_144_art",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_144_art",
+      "to": "144_art",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_144_art_144_art",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "p8",
+      "to": "portal_p8",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_p8_portal_p8",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_p8",
+      "to": "p8",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_p8_p8",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "p7",
+      "to": "portal_p7",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_p7_portal_p7",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_p7",
+      "to": "p7",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_p7_p7",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "p5",
+      "to": "portal_p5",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_p5_portal_p5",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_p5",
+      "to": "p5",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_p5_p5",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "p4",
+      "to": "portal_p4",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_p4_portal_p4",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_p4",
+      "to": "p4",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_p4_p4",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "p1",
+      "to": "portal_p1",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_p1_portal_p1",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_p1",
+      "to": "p1",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_p1_p1",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "p6",
+      "to": "portal_p6",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_p6_portal_p6",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_p6",
+      "to": "p6",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_p6_p6",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "p3",
+      "to": "portal_p3",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_p3_portal_p3",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_p3",
+      "to": "p3",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_p3_p3",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "p2",
+      "to": "portal_p2",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_p2_portal_p2",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_p2",
+      "to": "p2",
+      "distance": 1,
+      "via": "door",
+      "segmentId": "seg_portal_p2_p2",
+      "wheelchairAccessible": true,
+      "portalLink": true
+    },
+    {
+      "from": "portal_105",
+      "to": "portal_107",
+      "distance": 10,
+      "via": "hallway",
+      "segmentId": "seg_105_107",
+      "wheelchairAccessible": true
+    },
+    {
+      "from": "portal_107",
+      "to": "portal_105",
+      "distance": 10,
+      "via": "hallway",
+      "segmentId": "seg_107_105",
+      "wheelchairAccessible": true
+    }
+  ],
+  "roomToNode": {
+    "101": "101_business",
+    "103": "103_studco",
+    "105": "105",
+    "107": "107",
+    "109": "109_foods",
+    "110": "110",
+    "111": "111",
+    "112": "112",
+    "113": "113",
+    "115": "115",
+    "117": "117_techdesign",
+    "119": "119",
+    "121": "121",
+    "123": "123",
+    "125": "125_coop",
+    "131": "131_woodshop",
+    "133": "133",
+    "135": "135_commtech",
+    "137": "137_vocal",
+    "139": "139_music",
+    "142": "142_art",
+    "144": "144_art",
+    "202": "202",
+    "210": "210",
+    "theatre": "theatre_2",
+    "big gym": "gym5_big",
+    "small gym": "gym6_small",
+    "fitness": "fitness_centre",
+    "female washroom": "washroom_f2",
+    "female change room": "changeroom_f",
+    "male washroom": "washroom_m2",
+    "male changeroom": "changeroom_m",
+    "wolf den": "wolf_den",
+    "mail room": "mail_room",
+    "office": "main_office",
+    "guidance": "guidance_office",
+    "staff room": "staff_room",
+    "female staff washroom": "staff_washroom_f",
+    "servery": "servery",
+    "custodian": "custodian",
+    "stairs": "stairs_right_1",
+    "cafetorium": "cafetorium",
+    "elevator": "elevator",
+    "portable 8": "p8",
+    "portable 7": "p7",
+    "portable 5": "p5",
+    "portable 4": "p4",
+    "portable 1": "p1",
+    "portable 6": "p6",
+    "portable 3": "p3",
+    "portable 2": "p2",
+    "junction": "junction_out2",
+    "male staff washroom": "staff_washroom_m",
+    "pit": "pit2",
+    "street": "street2"
+  },
+  "floorImages": {
+    "1": "floor1.png",
+    "2": "floor2.png"
+  }
+}
